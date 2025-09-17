@@ -87,55 +87,191 @@
         "foils": {
             "enabled": true,
             "position": "on generators, at target plane, facing top and bottom",
+            "data_url": "https://zenodo.org/records/16473161/files/250603_1L_BABY_Run7.zip?download=1",
+            "data_directory": "250603_1L_BABY_Run7/DAQ",
             "materials": [
                 {
                     "position": "Above nGen tip",
                     "material": "Nb",
-                    "designator": null,
+                    "designator": "Nb Packet #5",
                     "irradiation_date": "6/3/2025",
-                    "number_of_foils": null,
+                    "number_of_foils": 2,
                     "distance_to_source": {
                         "value": 5.5,
                         "unit": "cm",
                         "note": "To generator axis at target plane"
                     },
                     "mass": {
-                        "value": null,
+                        "value": 999,
                         "unit": "g"
                     },
                     "mass_err": {
-                        "value": null,
+                        "value": 99,
                         "unit": "g"
                     },
                     "thickness": {
-                        "value": null,
+                        "value": 0.02,
                         "unit": "inch"
-                    }
+                    },
+                    "measurement_directory":[
+                        "Niobium5_20250604_1322_count1/UNFILTERED",
+                        "Niobium5_20250605_1916_count2/UNFILTERED",
+                        "Niobium5_20250606_1124_count3/UNFILTERED"
+                    ]  
                 },
                 {
                     "position": "Under nGen tip",
                     "material": "Zr",
-                    "designator": null,
+                    "designator": "Zr Packet #2",
                     "irradiation_date": "6/3/2025",
-                    "number_of_foils": 8,
+                    "number_of_foils": 6,
                     "distance_to_source": {
                         "value": 4.5,
                         "unit": "cm"
                     },
                     "mass": {
-                        "value": null,
+                        "value": 999,
                         "unit": "g"
                     },
                     "mass_err": {
-                        "value": null,
+                        "value": 99,
                         "unit": "g"
                     },
                     "thickness": {
-                        "value": null,
+                        "value": 0.03,
                         "unit": "inch"
+                    },
+                    "measurement_directory": [
+                        "Zirconium2_20250603_1347_count1/UNFILTERED",
+                        "Zirconium2_20250603_2001_count2/UNFILTERED",
+                        "Zirconium2_20250605_0009_count3/UNFILTERED",
+                        "Zirconium2_20250605_1145_count4/UNFILTERED"
+                    ]
+                }
+            ],
+            "background_directory": "Background_20250607_count1/UNFILTERED",
+            "check_sources": {
+                "Co60 Count 1": {
+                    "directory": "Co60_0_872uCi_2014Mar19_count1/UNFILTERED",
+                    "nuclide": "Co60",
+                    "activity": {
+                        "value": 0.872,
+                        "unit": "uCi",
+                        "date": "2014-03-19"
+                    },
+                    "energies": null,
+                    "intensities": null,
+                    "half_life": {
+                        "value": null,
+                        "unit": null
+                    }
+                },
+                "Co60 Count 2": {
+                    "directory": "Co60_0_872uCi_2014Mar19_count2/UNFILTERED",
+                    "nuclide": "Co60",
+                    "activity": {
+                        "value": 0.872,
+                        "unit": "uCi",
+                        "date": "2014-03-19"
+                    },
+                    "energies": null,
+                    "intensities": null,
+                    "half_life": {
+                        "value": null,
+                        "unit": null
+                    }
+                },
+                "Cs137 Count 1": {
+                    "directory": "Cs137_9_38uCi_2023Sep29_count1/UNFILTERED",
+                    "nuclide": "Cs137",
+                    "activity": {
+                        "value": 9.38,
+                        "unit": "uCi",
+                        "date": "2023-09-29"
+                    },
+                    "energies": null,
+                    "intensities": null,
+                    "half_life": {
+                        "value": null,
+                        "unit": null
+                    }
+                },
+                "Cs137 Count 2": {
+                    "directory": "Cs137_9_38uCi_2023Sep29_count2/UNFILTERED",
+                    "nuclide": "Cs137",
+                    "activity": {
+                        "value": 9.38,
+                        "unit": "uCi",
+                        "date": "2023-09-29"
+                    },
+                    "energies": null,
+                    "intensities": null,
+                    "half_life": {
+                        "value": null,
+                        "unit": null
+                    }
+                },
+                "Mn54 Count 1": {
+                    "directory": "Mn54_6_27uCi_2016May2_count1/UNFILTERED",
+                    "nuclide": "Mn54",
+                    "activity": {
+                        "value": 6.27,
+                        "unit": "uCi",
+                        "date": "2016-05-02"
+                    },
+                    "energies": null,
+                    "intensities": null,
+                    "half_life": {
+                        "value": null,
+                        "unit": null
+                    }
+                },
+                "Mn54 Count 2": {
+                    "directory": "Mn54_6_27uCi_2016May2_count2/UNFILTERED",
+                    "nuclide": "Mn54",
+                    "activity": {
+                        "value": 6.27,
+                        "unit": "uCi",
+                        "date": "2016-05-02"
+                    },
+                    "energies": null,
+                    "intensities": null,
+                    "half_life": {
+                        "value": null,
+                        "unit": null
+                    }
+                },
+                "Na22 Count 1": {
+                    "directory": "Na22_9_98uCi_2023Sep29_count1/UNFILTERED",
+                    "nuclide": "Na22",
+                    "activity": {
+                        "value": 9.98,
+                        "unit": "uCi",
+                        "date": "2023-09-29"
+                    },
+                    "energies": null,
+                    "intensities": null,
+                    "half_life": {
+                        "value": null,
+                        "unit": null
+                    }
+                },
+                "Na22 Count 2": {
+                    "directory": "Na22_9_98uCi_2023Sep29_count2/UNFILTERED",
+                    "nuclide": "Na22",
+                    "activity": {
+                        "value": 9.98,
+                        "unit": "uCi",
+                        "date": "2023-09-29"
+                    },
+                    "energies": null,
+                    "intensities": null,
+                    "half_life": {
+                        "value": null,
+                        "unit": null
                     }
                 }
-            ]
+            }
         },
         "diamond": {
             "enabled": false,
